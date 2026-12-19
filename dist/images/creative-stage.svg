@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 570" fill="none">
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="700" y2="570" gradientUnits="userSpaceOnUse"><stop stop-color="#10274e"/><stop offset=".52" stop-color="#09214c"/><stop offset="1" stop-color="#06152f"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#1977ff" stop-opacity=".8"/><stop offset="1" stop-color="#1263bd" stop-opacity="0"/></radialGradient>
+    <linearGradient id="floor" x1="340" y1="350" x2="340" y2="570" gradientUnits="userSpaceOnUse"><stop stop-color="#143668"/><stop offset="1" stop-color="#08172e"/></linearGradient>
+    <linearGradient id="edge" x1="120" y1="100" x2="570" y2="400" gradientUnits="userSpaceOnUse"><stop stop-color="#8ecfff"/><stop offset=".2" stop-color="#386cad"/><stop offset=".52" stop-color="#111e43"/><stop offset=".85" stop-color="#3063ac"/><stop offset="1" stop-color="#84cbff"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="420" y2="240" gradientUnits="userSpaceOnUse"><stop stop-color="#07275e"/><stop offset=".52" stop-color="#1258cf"/><stop offset="1" stop-color="#168cf5"/></linearGradient>
+    <linearGradient id="ribbon" x1="230" y1="32" x2="358" y2="208" gradientUnits="userSpaceOnUse"><stop stop-color="#e1faff"/><stop offset=".19" stop-color="#70edff"/><stop offset=".42" stop-color="#16baff"/><stop offset=".61" stop-color="#0873e6"/><stop offset=".8" stop-color="#58d9ff"/><stop offset="1" stop-color="#b5f8ff"/></linearGradient>
+    <linearGradient id="ribbonDark" x1="260" y1="70" x2="350" y2="190" gradientUnits="userSpaceOnUse"><stop stop-color="#033aa8"/><stop offset=".5" stop-color="#1789ff"/><stop offset="1" stop-color="#002d90"/></linearGradient>
+    <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".55" fill="#b0dfff" opacity=".35"/></pattern>
+    <clipPath id="screenClip"><rect width="420" height="240" rx="2"/></clipPath>
+  </defs>
+  <path fill="url(#room)" d="M0 0h700v570H0z"/>
+  <ellipse cx="430" cy="234" rx="330" ry="245" fill="url(#glow)"/>
+  <g stroke="#6ca8f5" opacity=".12">
+    <path d="M0 70h700M0 135h700M0 200h700M0 265h700M0 330h700"/>
+    <path d="M65 0v355M140 0v355M215 0v355M290 0v355M365 0v355M440 0v355M515 0v355M590 0v355M665 0v355"/>
+  </g>
+  <path d="M0 355 700 330v240H0z" fill="url(#floor)"/>
+  <g stroke="#4284d4" opacity=".25">
+    <path d="M0 385 700 357M0 422 700 389M0 471 700 432M0 532 700 485"/>
+    <path d="M350 340 0 570M370 340 110 570M390 340 220 570M410 340 330 570M430 340 440 570M450 340 550 570M470 340 660 570"/>
+  </g>
+  <ellipse cx="360" cy="467" rx="239" ry="33" fill="#020c22" opacity=".65"/>
+  <path d="m127 447 272-36 193 35-269 43z" fill="#153b73" stroke="#397dd3"/>
+  <path d="m127 447 196 42v10l-196-42z" fill="#0b2249"/>
+  <path d="m323 489 269-43v10l-269 43z" fill="#102a53"/>
+  <path d="m146 447 251-32 172 31-245 38z" stroke="#4cbaff" stroke-opacity=".55"/>
+  <g>
+    <path d="m212 328 20 4v105l-20-4z" fill="#07162e"/>
+    <path d="m232 332 8-5v105l-8 5z" fill="#28538b"/>
+    <path d="m442 361 20 4v47l-20-4z" fill="#07162e"/>
+    <path d="m462 365 8-5v47l-8 5z" fill="#28538b"/>
+  </g>
+  <path d="m154 92 408 54 17-10-409-54z" fill="#507db4"/>
+  <path d="m562 146 17-10-40 251-17 10z" fill="#102b54" stroke="#477cb5"/>
+  <path d="m154 92 408 54-40 251-408-54z" fill="url(#edge)"/>
+  <g transform="matrix(.925 .122 -.165 .95 164 101)">
+    <g clip-path="url(#screenClip)">
+      <rect width="420" height="240" fill="url(#screen)"/>
+      <rect width="420" height="240" fill="url(#dots)" opacity=".55"/>
+      <g stroke="#8bdfff" opacity=".25">
+        <path d="M180 0v240M210 0v240M240 0v240M270 0v240M300 0v240M330 0v240M360 0v240M390 0v240"/>
+        <path d="M165 30h255M165 60h255M165 90h255M165 120h255M165 150h255M165 180h255M165 210h255"/>
+      </g>
+      <ellipse cx="306" cy="124" rx="100" ry="84" fill="#55cfff" opacity=".13"/>
+      <path d="M253 34c55-25 131 13 129 57-2 40-64 48-95 78-17 16-14 32 8 45-49-4-79-26-70-53 10-34 91-54 100-83 7-23-24-43-72-44z" fill="url(#ribbonDark)"/>
+      <path d="M252 34c50-25 128 3 135 42 8 44-64 62-96 88-20 17-16 35 4 50-34-12-53-32-43-54 16-34 87-53 100-81 13-27-40-53-100-45z" fill="url(#ribbon)"/>
+      <path d="M258 34c54-20 117 9 124 42 7 32-39 49-80 72" stroke="#d1f9ff" stroke-width="1.5" opacity=".8"/>
+      <path d="M242 182c8 12 25 25 53 32" stroke="#a8f4ff" stroke-width="1.5"/>
+      <g fill="#fff" font-family="Arial,Helvetica,sans-serif">
+        <text x="22" y="29" font-size="8" letter-spacing="2.4" opacity=".8">TRIVEDA ADDS</text>
+        <text x="20" y="108" font-size="32" font-weight="700" letter-spacing="-1.5">IDEAS</text>
+        <text x="20" y="143" font-size="32" font-weight="700" letter-spacing="-1.5">IN MOTION</text>
+        <path d="M22 160h46" stroke="#5de5ff" stroke-width="3"/>
+        <text x="22" y="219" font-size="7" letter-spacing="1.8" opacity=".8">CREATIVE MEDIA STUDIO</text>
+      </g>
+    </g>
+    <rect x="1" y="1" width="418" height="238" rx="2" stroke="#83d9ff" stroke-opacity=".8"/>
+  </g>
+  <g fill="#66caff" opacity=".7"><circle cx="42" cy="113" r="2"/><circle cx="636" cy="104" r="2"/><circle cx="607" cy="293" r="2"/></g>
+</svg>
